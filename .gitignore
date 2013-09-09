@@ -3,3 +3,5 @@ vendor
 composer.phar
 tests/_data/cache
 composer.lock
+config.bat
+node_modules
