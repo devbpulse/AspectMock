@@ -4,3 +4,5 @@ composer.phar
 tests/_data/cache
 composer.lock
 tests/_helpers/_generated
+config.bat
+node_modules
